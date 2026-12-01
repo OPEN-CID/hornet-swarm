@@ -107,6 +107,13 @@ $SafetyNote = @{
   'cooking'          = "> Cook to safe temperatures, respect allergies, and when in doubt throw it out."
   'data-platforms'   = "> Cloud data platforms bill by usage: set cost controls and test on small data first."
   'hardware'         = "> Hardware safety: unplug before opening, never open a PSU, get a pro for mains wiring."
+  'security-privacy' = "> Security information only: if you suspect an active breach, contact the service provider and consider professional incident help."
+  'compliance'       = "> General information only: not legal advice. Confirm regulated decisions with licensed counsel or your auditor."
+  'accounting'       = "> General information only: not tax or accounting advice. Confirm filings with a licensed accountant."
+  'health-ops'       = "> Billing information only: never care advice. Confirm medical decisions with a qualified clinician."
+  'senior-care'      = "> Family information only: for medical concerns consult a clinician; for suspected neglect or abuse contact local authorities."
+  'real-estate'      = "> General information only: not financial, legal, or investment advice. Confirm deals with your agent and attorney."
+  'people-hr'        = "> General HR information only: confirm employment decisions with qualified HR or legal counsel; never screen on protected traits."
 }
 
 $Template = @'

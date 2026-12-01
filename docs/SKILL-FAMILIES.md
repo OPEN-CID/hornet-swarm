@@ -14,7 +14,7 @@ science, data, business, architecture — anything.
 | **Review** | `-review` | Audit work for gaps and risks | "Check this before it ships" |
 | **Playbook** | `-playbook` | Best practices + operating system | "How do experts run this?" |
 
-## Applied to every domain (v1: 163 skills)
+## Applied to every domain (733 entries: 691 skills + 42 workflows)
 
 | Domain | Translate | Parse | Do (examples) | Review | Playbook |
 |---|---|---|---|---|---|
@@ -36,6 +36,19 @@ science, data, business, architecture — anything.
 | saas-tools | n/a | brief-parse | notion/figma/slack/stripe/shopify setups | business-review | ops-playbook |
 | gamedev | n/a | paper-parse | unity/unreal/godot/pixel-audio/publish | content-review | playtest loop embedded |
 | frameworks | code-explain | api-docs | react/next/vue/django/rails/fastapi/spring/laravel | code-review | idioms + arch embedded per framework |
+| security-privacy | security-translate | breach-parse | account-lockdown, backup-verify | account-security-review | privacy-playbook |
+| product-ux | ux-jargon-translate | feedback-parse | user-story-write, wireframe-plan | usability-review | product-playbook |
+| sales-marketing | marketing-translate | campaign-parse | funnel-build, lead-magnet | pricing-review | growth-playbook |
+| customer-success | support-translate | ticket-parse | help-center-write, churn-save | support-quality-review | success-playbook |
+| people-hr | policy-translate | resume-parse | job-desc-write, salary-band | hiring-review | people-playbook |
+| accounting | accounting-translate | receipt-parse | bookkeeping-setup, payroll-run | books-review | accounting-playbook |
+| compliance | regulation-translate | policy-parse | gdpr-checklist, audit-prep | compliance-review | compliance-playbook |
+| supply-chain | logistics-translate | quote-parse | vendor-scorecard, inventory-plan | supplier-review | sourcing-playbook |
+| real-estate | realty-translate | listing-parse | rental-analyze, offer-worksheet | deal-review | landlord-playbook |
+| health-ops | insurance-translate | bill-parse | referral-track, claim-appeal | care-cost-review | patient-playbook |
+| fashion-style | fit-translate | closet-parse | capsule-build, color-match | wardrobe-review | style-playbook |
+| senior-care | care-options-translate | needs-parse | caregiver-plan, fall-proofing | care-quality-review | caregiving-playbook |
+| mobile-dev | mobile-translate | app-spec-parse | push-plan, store-listing | app-review-prep | app-ship-playbook |
 
 ## Language skills (the 6th family in practice)
 
@@ -55,14 +68,18 @@ skills, served by the same MCP server. Rule of thumb: **one job = skill,
 ordered jobs with handoffs = workflow**. If a play grows branches, split it;
 if a step is reused alone, it already exists as a skill.
 
-## Life domains use the same 5 kinds
+## Life and ops categories use the same 5 kinds
 
-All 26 life categories (`travel` … `culture`) follow Translate → Parse →
+All 28 life categories (`travel` … `culture`, plus `fashion-style` and
+`senior-care`) and the ops categories (`health-ops`, `real-estate`,
+`supply-chain`) follow Translate → Parse →
 Do → Review → Playbook like the dev domains. Examples: `visa-prep` (parse),
 `lease-review` / `used-car-review` / `portfolio-review` (review kind —
 severity findings plus verdict), `pack-playbook`-style routines embedded in
 each playbook skill. Sensitive categories (`safety`, `wealth`, `law-life`,
-`parenting`, `fitness`, `outdoors`, `vehicles`, `pets`, `cooking`) get
+`parenting`, `fitness`, `outdoors`, `vehicles`, `pets`, `cooking`,
+`security-privacy`, `compliance`, `accounting`, `health-ops`,
+`senior-care`, `real-estate`, `people-hr`) get
 automatic guardrail notes from the generator (see `scripts/generate-skills.ps1`
 `$SafetyNote`) — information only, professionals decide.
 

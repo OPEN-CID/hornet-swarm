@@ -1,6 +1,16 @@
-# Skills index - hornet-swarm (643 skills)
+# Skills index - hornet-swarm (733 skills)
 
 > Paste this file (or one section) into any agent context (AGENTS.md, CLAUDE.md, GEMINI.md, system prompt, chat) to make every skill visible. Full instructions live in each linked SKILL.md. Generated from registry.json - do not hand-edit.
+
+## accounting (7)
+
+- **accounting-playbook**: keeping books clean, year-end prep -> `skills/accounting-playbook/SKILL.md`
+- **accounting-translate**: confusing financial reports, reviewing statements -> `skills/accounting-translate/SKILL.md`
+- **bookkeeping-setup**: starting business books, messy finances -> `skills/bookkeeping-setup/SKILL.md`
+- **books-review**: month-end close, before tax filing -> `skills/books-review/SKILL.md`
+- **month-end-close** [flow]: month-end close, payroll week -> `workflows/month-end-close/SKILL.md`
+- **payroll-run**: paying employees, new hire payroll -> `skills/payroll-run/SKILL.md`
+- **receipt-parse**: catching up on books, shoebox of receipts -> `skills/receipt-parse/SKILL.md`
 
 ## business-ops (24)
 
@@ -86,6 +96,16 @@
 - **security-arch**: threat-modeling a system -> `skills/security-arch/SKILL.md`
 - **stakeholder-translate**: presenting architecture to leadership -> `skills/stakeholder-translate/SKILL.md`
 
+## compliance (7)
+
+- **audit-prep**: certification coming up, auditor visit scheduled -> `skills/audit-prep/SKILL.md`
+- **compliance-playbook**: staying certified, renewal season -> `skills/compliance-playbook/SKILL.md`
+- **compliance-review**: pre-certification check, vendor security questionnaire -> `skills/compliance-review/SKILL.md`
+- **gdpr-checklist**: data deletion request, privacy rights request -> `skills/gdpr-checklist/SKILL.md`
+- **policy-parse**: preparing for an audit, reading a new policy -> `skills/policy-parse/SKILL.md`
+- **regulation-translate**: new regulation to follow, customer asks about compliance -> `skills/regulation-translate/SKILL.md`
+- **soc2-prep** [flow]: certification coming up, enterprise deal requires SOC 2 -> `workflows/soc2-prep/SKILL.md`
+
 ## cooking (17)
 
 - **baking-basics**: starting baking -> `skills/baking-basics/SKILL.md`
@@ -157,6 +177,16 @@
 - **local-history**: local roots -> `skills/local-history/SKILL.md`
 - **media-literacy**: daily news -> `skills/media-literacy/SKILL.md`
 - **museum-trip**: family museum days -> `skills/museum-trip/SKILL.md`
+
+## customer-success (7)
+
+- **churn-save**: cancellation requests, renewal season -> `skills/churn-save/SKILL.md`
+- **help-center-write**: repeated questions, new feature launch -> `skills/help-center-write/SKILL.md`
+- **success-playbook**: cutting churn, scaling CS -> `skills/success-playbook/SKILL.md`
+- **support-quality-review**: monthly QA, CSAT dropped -> `skills/support-quality-review/SKILL.md`
+- **support-translate**: policy confusion, angry about process -> `skills/support-translate/SKILL.md`
+- **ticket-parse**: weekly ticket triage, spike in complaints -> `skills/ticket-parse/SKILL.md`
+- **winback-run** [flow]: churn spike, cancellation wave -> `workflows/winback-run/SKILL.md`
 
 ## data-ai (13)
 
@@ -324,6 +354,16 @@
 - **twitch-stream**: new streamers -> `skills/twitch-stream/SKILL.md`
 - **wifi-fix**: wifi dead zones -> `skills/wifi-fix/SKILL.md`
 
+## fashion-style (7)
+
+- **capsule-build**: simpler mornings, wardrobe restart -> `skills/capsule-build/SKILL.md`
+- **closet-parse**: seasonal refresh, closet chaos -> `skills/closet-parse/SKILL.md`
+- **color-match**: colors wash me out, building cohesion -> `skills/color-match/SKILL.md`
+- **fit-translate**: confusing size charts, tailoring visit -> `skills/fit-translate/SKILL.md`
+- **style-playbook**: lasting style, budget refresh -> `skills/style-playbook/SKILL.md`
+- **wardrobe-refresh** [flow]: seasonal refresh, nothing to wear -> `workflows/wardrobe-refresh/SKILL.md`
+- **wardrobe-review**: before shopping, nothing to wear -> `skills/wardrobe-review/SKILL.md`
+
 ## fitness (18)
 
 - **climbing-fitness**: climbing beginners -> `skills/climbing-fitness/SKILL.md`
@@ -386,6 +426,16 @@
 - **nvidia-gpu**: ML rigs or gaming GPUs -> `skills/nvidia-gpu/SKILL.md`
 - **pc-build**: custom desktop builds -> `skills/pc-build/SKILL.md`
 - **raspberry-pi**: Pi projects -> `skills/raspberry-pi/SKILL.md`
+
+## health-ops (7)
+
+- **bill-fight** [flow]: big medical bill, wrong charges -> `workflows/bill-fight/SKILL.md`
+- **bill-parse**: big medical bill, EOB arrived -> `skills/bill-parse/SKILL.md`
+- **care-cost-review**: big bill arrived, before paying -> `skills/care-cost-review/SKILL.md`
+- **claim-appeal**: claim denied, prior auth denied -> `skills/claim-appeal/SKILL.md`
+- **insurance-translate**: confusing medical bill, new insurance plan -> `skills/insurance-translate/SKILL.md`
+- **patient-playbook**: paperwork chaos, managing family care -> `skills/patient-playbook/SKILL.md`
+- **referral-track**: waiting on referral, prior auth stuck -> `skills/referral-track/SKILL.md`
 
 ## home-life (23)
 
@@ -548,6 +598,16 @@
 - **speed-reading**: heavy reading loads -> `skills/speed-reading/SKILL.md`
 - **stoicism-basics**: stress and setbacks -> `skills/stoicism-basics/SKILL.md`
 
+## mobile-dev (7)
+
+- **app-review-prep**: before submission, after a rejection -> `skills/app-review-prep/SKILL.md`
+- **app-ship** [flow]: launching an app, new release -> `workflows/app-ship/SKILL.md`
+- **app-ship-playbook**: steady app releases, cutting review times -> `skills/app-ship-playbook/SKILL.md`
+- **app-spec-parse**: new app idea, before estimating -> `skills/app-spec-parse/SKILL.md`
+- **mobile-translate**: choosing mobile stack, native or cross-platform -> `skills/mobile-translate/SKILL.md`
+- **push-plan**: lifting retention, adding notifications -> `skills/push-plan/SKILL.md`
+- **store-listing**: submitting an app, downloads stalled -> `skills/store-listing/SKILL.md`
+
 ## music (11)
 
 - **bass-guitar**: new bassists -> `skills/bass-guitar/SKILL.md`
@@ -599,6 +659,15 @@
 - **teen-talk**: shut-down conversations -> `skills/teen-talk/SKILL.md`
 - **toddler-guide**: toddler chaos -> `skills/toddler-guide/SKILL.md`
 
+## people-hr (6)
+
+- **hiring-review**: quarterly hiring audit, offer disputes -> `skills/hiring-review/SKILL.md`
+- **job-desc-write**: opening a role, rewriting a job post -> `skills/job-desc-write/SKILL.md`
+- **people-playbook**: first HR hire, scaling the team -> `skills/people-playbook/SKILL.md`
+- **policy-translate**: confusing HR policy, new handbook -> `skills/policy-translate/SKILL.md`
+- **resume-parse**: screening applicants, too many resumes -> `skills/resume-parse/SKILL.md`
+- **salary-band**: setting pay ranges, offer decisions -> `skills/salary-band/SKILL.md`
+
 ## pets (11)
 
 - **aquarium-start**: first tanks -> `skills/aquarium-start/SKILL.md`
@@ -636,6 +705,16 @@
 - **onboard-hire** [flow]: new hire starting, onboarding someone -> `workflows/onboard-hire/SKILL.md`
 - **task-planner**: Turn vague goals into ordered tasks with owners and done-criteria. Use when starting any multi-step project. -> `skills/task-planner/SKILL.md`
 
+## product-ux (7)
+
+- **feedback-parse**: after user interviews, survey results in -> `skills/feedback-parse/SKILL.md`
+- **product-launch** [flow]: releasing a feature, product launch -> `workflows/product-launch/SKILL.md`
+- **product-playbook**: owning a product, launch planning -> `skills/product-playbook/SKILL.md`
+- **usability-review**: before shipping UI, after usability tests -> `skills/usability-review/SKILL.md`
+- **user-story-write**: planning a feature, sprint planning -> `skills/user-story-write/SKILL.md`
+- **ux-jargon-translate**: sharing research findings, stakeholder confusion -> `skills/ux-jargon-translate/SKILL.md`
+- **wireframe-plan**: starting a design, before hi-fi mockups -> `skills/wireframe-plan/SKILL.md`
+
 ## quality-testing (9)
 
 - **code-review**: Perform thorough actionable code reviews with severity-ranked findings. Use when reviewing a diff, PR, or uncommitted changes. -> `skills/code-review/SKILL.md`
@@ -647,6 +726,16 @@
 - **security-audit**: Hunt OWASP-style vulnerabilities with severity and concrete fixes. Use when auditing auth, inputs, secrets, or before releases. -> `skills/security-audit/SKILL.md`
 - **tdd-workflow**: Drive development red-green-refactor in tiny verifiable loops. Use when building features test-first or fixing bugs with regression proof. -> `skills/tdd-workflow/SKILL.md`
 - **test-generator**: Generate focused unit, integration, and e2e tests with clear arrange-act-assert. Use when adding tests for new or uncovered code. -> `skills/test-generator/SKILL.md`
+
+## real-estate (7)
+
+- **deal-review**: inspection back, contingency deadline -> `skills/deal-review/SKILL.md`
+- **landlord-playbook**: first rental, self-managing -> `skills/landlord-playbook/SKILL.md`
+- **listing-parse**: comparing listings, before touring -> `skills/listing-parse/SKILL.md`
+- **offer-worksheet**: ready to bid, multiple-offer situation -> `skills/offer-worksheet/SKILL.md`
+- **realty-translate**: house hunting, confusing disclosures -> `skills/realty-translate/SKILL.md`
+- **rental-analyze**: rental offer coming, comparing properties -> `skills/rental-analyze/SKILL.md`
+- **rental-buy** [flow]: buying property, rental purchase -> `workflows/rental-buy/SKILL.md`
 
 ## relationships (12)
 
@@ -686,6 +775,16 @@
 - **selfdefense-basics**: personal safety confidence -> `skills/selfdefense-basics/SKILL.md`
 - **storm-prep**: storm season -> `skills/storm-prep/SKILL.md`
 
+## sales-marketing (7)
+
+- **campaign-parse**: campaign ended, reviewing ad spend -> `skills/campaign-parse/SKILL.md`
+- **funnel-build**: leads are random, launching acquisition -> `skills/funnel-build/SKILL.md`
+- **growth-playbook**: steady pipeline needed, scaling acquisition -> `skills/growth-playbook/SKILL.md`
+- **lead-magnet**: growing email list, needing leads -> `skills/lead-magnet/SKILL.md`
+- **marketing-translate**: confusing dashboards, monthly marketing review -> `skills/marketing-translate/SKILL.md`
+- **pricing-review**: changing prices, new product pricing -> `skills/pricing-review/SKILL.md`
+- **sales-pipeline** [flow]: starting acquisition, empty pipeline -> `workflows/sales-pipeline/SKILL.md`
+
 ## science-big (9)
 
 - **climate-basics**: climate literacy -> `skills/climate-basics/SKILL.md`
@@ -711,6 +810,26 @@
 - **sci-term-translate**: unreadable academic papers -> `skills/sci-term-translate/SKILL.md`
 - **stats-helper**: analyzing experimental results -> `skills/stats-helper/SKILL.md`
 
+## security-privacy (7)
+
+- **account-lockdown**: suspected hack, strange login alerts -> `skills/account-lockdown/SKILL.md`
+- **account-security-review**: yearly security cleanup, after losing a device -> `skills/account-security-review/SKILL.md`
+- **backup-verify**: quarterly backup check, before OS reinstall -> `skills/backup-verify/SKILL.md`
+- **breach-parse**: breach letter arrived, alert about exposed data -> `skills/breach-parse/SKILL.md`
+- **breach-response** [flow]: suspected hack, strange login alerts -> `workflows/breach-response/SKILL.md`
+- **privacy-playbook**: tightening privacy, new phone setup -> `skills/privacy-playbook/SKILL.md`
+- **security-translate**: confusing breach notice, privacy prompt help -> `skills/security-translate/SKILL.md`
+
+## senior-care (7)
+
+- **care-circle** [flow]: care begins, parent needs help -> `workflows/care-circle/SKILL.md`
+- **caregiver-plan**: family shares care, hiring help -> `skills/caregiver-plan/SKILL.md`
+- **caregiving-playbook**: long-term caregiving, caregiver burnout -> `skills/caregiving-playbook/SKILL.md`
+- **care-options-translate**: planning for aging parents, care choices overwhelm -> `skills/care-options-translate/SKILL.md`
+- **care-quality-review**: monthly care check, worried about care -> `skills/care-quality-review/SKILL.md`
+- **fall-proofing**: after a fall, aging in place -> `skills/fall-proofing/SKILL.md`
+- **needs-parse**: care needs changed, after a fall or diagnosis -> `skills/needs-parse/SKILL.md`
+
 ## software-build (21)
 
 - **a11y-basics**: inclusive UI -> `skills/a11y-basics/SKILL.md`
@@ -734,6 +853,16 @@
 - **saas-starter**: product startups -> `skills/saas-starter/SKILL.md`
 - **ship-feature** [flow]: building a feature, shipping code -> `workflows/ship-feature/SKILL.md`
 - **webapp-build**: building a web app -> `skills/webapp-build/SKILL.md`
+
+## supply-chain (7)
+
+- **inventory-plan**: stockouts, cash stuck in stock -> `skills/inventory-plan/SKILL.md`
+- **logistics-translate**: confusing freight quote, first import -> `skills/logistics-translate/SKILL.md`
+- **quote-parse**: choosing a supplier, quotes in hand -> `skills/quote-parse/SKILL.md`
+- **restock-order** [flow]: reordering stock, new supplier needed -> `workflows/restock-order/SKILL.md`
+- **sourcing-playbook**: single-supplier risk, building resilience -> `skills/sourcing-playbook/SKILL.md`
+- **supplier-review**: before renewals, quality complaints -> `skills/supplier-review/SKILL.md`
+- **vendor-scorecard**: renewing contracts, vendor problems -> `skills/vendor-scorecard/SKILL.md`
 
 ## travel (21)
 

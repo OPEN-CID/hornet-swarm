@@ -1,7 +1,7 @@
 # World Skills Taxonomy — every job gets a skill
 
 Dev-only catalogs cover ~10% of agent work. This repo covers the rest:
-14 super-domains, 116 skills in v1, open-ended via the skill factory.
+16 macro-domains, 64 categories, open-ended via the skill factory.
 
 ## The 14 domains
 
@@ -58,8 +58,42 @@ Dev-only catalogs cover ~10% of agent work. This repo covers the rest:
 | 49 | SaaS & company tools | `saas-tools` | 8 | Notion, Figma, Slack, Zoom, Stripe, Shopify, Etsy, Google Workspace |
 | 50 | Web frameworks | `frameworks` | 8 | React, Next.js, Vue, Django, Rails, FastAPI, Spring Boot, Laravel |
 | 51 | Game development | `gamedev` | 8 | Unity, Unreal, Godot, pixel art, game audio, publishing, Roblox, Minecraft |
+| 52 | Cybersecurity & privacy | `security-privacy` | 6 | alerts in plain language, breach facts, lockdowns, backup tests, security audits, privacy hygiene |
+| 53 | Product & UX | `product-ux` | 6 | UX translation, feedback themes, user stories, wireframes, usability audits, product routine |
+| 54 | Sales & marketing | `sales-marketing` | 6 | metrics in plain language, campaign facts, funnels, lead magnets, pricing audits, growth routine |
+| 55 | Customer success | `customer-success` | 6 | policy translation, ticket triage, help centers, churn saves, quality audits, CS routine |
+| 56 | People & HR | `people-hr` | 6 | policy translation, resume screening, job posts, salary bands, hiring audits, HR routine |
+| 57 | Accounting | `accounting` | 6 | statements in plain language, receipt parsing, bookkeeping setup, payroll, close audits, books routine |
+| 58 | Regulatory compliance | `compliance` | 6 | regulation translation, requirement extraction, GDPR requests, audit prep, control audits, compliance routine |
+| 59 | Supply chain | `supply-chain` | 6 | logistics in plain language, quote comparison, vendor scorecards, inventory plans, supplier audits, sourcing routine |
+| 60 | Real estate investing | `real-estate` | 6 | listing translation, fact sheets, rental math, offer packs, deal audits, landlord routine |
+| 61 | Healthcare admin | `health-ops` | 6 | insurance in plain language, bill parsing, referral tracking, claim appeals, bill audits, patient routine |
+| 62 | Fashion & style | `fashion-style` | 6 | fit translation, closet sorts, capsules, color matching, wardrobe audits, style routine |
+| 63 | Senior care | `senior-care` | 6 | care options in plain language, needs maps, caregiver schedules, fall-proofing, care audits, caregiving routine |
+| 64 | Mobile development | `mobile-dev` | 6 | stack trade-offs, app specs, push plans, store listings, review prep, ship routine |
 
-(51 category keys. Total: **643 entries = 613 skills + 30 workflows** — and growing via `docs/INTAKE.md`.
+(64 category keys. Total: **733 entries = 691 skills + 42 workflows** — and growing via `docs/INTAKE.md`.
+
+## Macro-domain map (16 domains → categories)
+
+| Macro-domain | Categories |
+|---|---|
+| Software Engineering | `software-build`, `quality-testing`, `git-release`, `docs-research`, `languages`, `frameworks`, `mobile-dev` |
+| DevOps / Cloud / SRE | `devops-infra`, `cloud`, `data-platforms` |
+| Cybersecurity / Privacy | `security-privacy`, `safety`, `everyday-tech` |
+| Data / AI / ML | `data-ai`, `data-pipeline`, `company-arch` |
+| Product / UX | `product-ux`, `creative-media` |
+| Business / Ops | `business-ops`, `company-arch`, `saas-tools`, `supply-chain` |
+| Finance / Accounting | `legal-finance`, `wealth`, `accounting` |
+| Legal / Compliance | `law-life`, `compliance` |
+| Sales / Marketing | `sales-marketing`, `creative-media` |
+| Customer Success / Support | `customer-success`, `business-ops` |
+| People / HR / L&D | `people-hr`, `leadership`, `education` |
+| Writing / Publishing | `writing`, `creative-media` |
+| Science / Education | `education`, `science-lab`, `science-big` |
+| Healthcare Ops | `medical-health`, `health-ops` |
+| Physical World / Trades / Supply Chain / Real Estate | `diy-maker`, `housing`, `real-estate`, `vehicles`, `outdoors`, `eco`, `pets`, `events`, `safety`, `supply-chain` |
+| Personal Productivity / Life | `productivity`, `knowledge`, `mind`, `relationships`, `parenting`, `senior-care`, `travel`, `cooking`, `fitness`, `craft`, `music`, `play`, `civic`, `culture`, `fashion-style`, `everyday-tech`, `meta` |
 
 **Workflows are plays, not a category.** Anything multi-step becomes a workflow
 (`workflows/<name>/SKILL.md`, generated from `catalog/workflows*.json`): it loads

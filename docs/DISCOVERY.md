@@ -85,11 +85,11 @@ From the Agent Skills spec and Anthropic's engineering notes:
 
 | Layer | What loads | Measured cost |
 |---|---|---|
-| Full preload (never do this) | all 643 SKILL.md bodies | ~264K tokens - guarantees context rot |
-| Registry index | name + description x 643 | ~17K tokens - still over 8K tool budgets |
-| Router (`SKILLS.md`) | trigger phrases x 643 | ~14K tokens - paste per-category (~250 tok each) |
+| Full preload (never do this) | all 733 SKILL.md bodies | ~305K tokens - guarantees context rot |
+| Registry index | name + description x 733 | ~20K tokens - still over 8K tool budgets |
+| Router (`SKILLS.md`) | trigger phrases x 733 | ~16K tokens - paste per-category (~250 tok each) |
 | One category section | ~12 skills, triggers only | ~250 tokens |
-| One skill body (avg / p99 / max) | single SKILL.md | ~412 / ~888 / ~928 tokens |
+| One skill body (avg / p99) | single SKILL.md | ~415 / ~878 tokens |
 | One MCP `search_skills` hit list | top-10 matches | ~200 tokens, then full skill on demand |
 
 Rules from this: install the working set (L0), keep one router section in
