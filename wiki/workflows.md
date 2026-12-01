@@ -8,6 +8,24 @@ Pass exams with prep, mocks, and readiness proof. Use before test day.
 
 Steps: `exam-prep, practice-test-maker, exam-readiness-review`
 
+## `app-ship` (mobile-dev)
+
+Ship a mobile app from spec to store listing to approved release. Use for launches.
+
+Steps: `app-spec-parse, push-plan, store-listing, app-review-prep`
+
+## `bill-fight` (health-ops)
+
+Fight a medical bill from parsing to appeal to settled amount. Use for big or wrong bills.
+
+Steps: `bill-parse, insurance-translate, claim-appeal, care-cost-review`
+
+## `breach-response` (security-privacy)
+
+Respond to a suspected hack from alert to locked-down accounts. Use when logins look wrong.
+
+Steps: `phishing-spot, account-lockdown, password-manager, backup-verify`
+
 ## `buy-and-move` (housing)
 
 Buy and move into a home from search to settled. Use for house hunters.
@@ -19,6 +37,12 @@ Steps: `buy-home, home-inspect, mortgage-basics, moving-checklist`
 Buy a used car with research, inspection, and insurance. Use when car shopping.
 
 Steps: `car-buy, used-car-review, insurance-guide`
+
+## `care-circle` (senior-care)
+
+Set up elder care from needs map to schedule to proofed home. Use when care begins.
+
+Steps: `needs-parse, caregiver-plan, fall-proofing, care-quality-review`
 
 ## `career-switch` (career)
 
@@ -98,6 +122,12 @@ Migrate databases with zero-surprise cutover. Use for moves.
 
 Steps: `db-migration, data-quality-check, deploy-checklist`
 
+## `month-end-close` (accounting)
+
+Close the month from receipts to reconciled books and payroll. Use at every month-end.
+
+Steps: `receipt-parse, bookkeeping-setup, books-review, payroll-run`
+
 ## `newborn-arrival` (parenting)
 
 Welcome a newborn with ready home, care basics, and fed parents. Use before due dates.
@@ -116,6 +146,12 @@ Plan a complete trip from idea to packed bag. Use for any vacation.
 
 Steps: `trip-plan, itinerary-builder, budget-travel, packing-list, travel-safety`
 
+## `product-launch` (product-ux)
+
+Launch a feature from stories to tested UI to announcement. Use for product releases.
+
+Steps: `user-story-write, wireframe-plan, usability-review, marketing-copy, content-review`
+
 ## `publish-newsletter` (creative-media)
 
 Publish a newsletter issue from idea to sent. Use for weekly publishing.
@@ -128,17 +164,35 @@ Renovate one room on budget without chaos. Use for refreshes.
 
 Steps: `renovation-budget, paint-guide, declutter-guide`
 
+## `rental-buy` (real-estate)
+
+Buy property from listing facts to deal math to vetted offer. Use for purchases.
+
+Steps: `listing-parse, rental-analyze, offer-worksheet, deal-review`
+
 ## `research-dossier` (docs-research)
 
 Research any topic into a sourced dossier with recommendation. Use for decisions.
 
 Steps: `tech-research, paper-summarizer, citation-check, report-writing`
 
+## `restock-order` (supply-chain)
+
+Restock from quotes to scored supplier to inventory plan. Use when reordering.
+
+Steps: `quote-parse, vendor-scorecard, supplier-review, inventory-plan`
+
 ## `run-event` (events)
 
 Run an event from idea to toast. Use for parties and celebrations.
 
 Steps: `party-plan, event-budget, toast-speech`
+
+## `sales-pipeline` (sales-marketing)
+
+Build pipeline from funnel to lead magnet to customer interviews. Use when starting acquisition.
+
+Steps: `funnel-build, lead-magnet, customer-interviews, pricing-review`
 
 ## `sell-home` (housing)
 
@@ -158,6 +212,12 @@ Ship a service from container to monitored production. Use for launches.
 
 Steps: `docker-setup, ci-pipeline, deploy-checklist`
 
+## `soc2-prep` (compliance)
+
+Prepare for SOC 2 or similar certification from requirements to audit pack. Use 6 weeks before the audit.
+
+Steps: `policy-parse, audit-prep, compliance-review, security-audit`
+
 ## `start-business` (business-ops)
 
 Launch a business from idea to first paying customer. Use for founders.
@@ -170,6 +230,12 @@ Grow food from plan to harvest. Use for garden seasons.
 
 Steps: `gardening-plan, compost-guide, water-save`
 
+## `wardrobe-refresh` (fashion-style)
+
+Refresh a wardrobe from closet sort to capsule to buy list. Use each season.
+
+Steps: `closet-parse, capsule-build, color-match, wardrobe-review`
+
 ## `wedding-day` (events)
 
 Run a wedding from plan to last dance. Use for engagements.
@@ -181,4 +247,10 @@ Steps: `wedding-plan, party-plan, toast-speech`
 Welcome a pet with setup, training, and cover. Use for new pets.
 
 Steps: `pet-care, dog-train, pet-insurance`
+
+## `winback-run` (customer-success)
+
+Win back churn from reasons to save scripts to help articles. Use when churn spikes.
+
+Steps: `ticket-parse, churn-save, support-quality-review, help-center-write`
 

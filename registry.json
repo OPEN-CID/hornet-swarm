@@ -3,7 +3,7 @@
     "name":  "hornet-swarm-registry",
     "version":  "1.0.0",
     "spec":  "anthropic-agent-skills",
-    "count":  643,
+    "count":  733,
     "skills":  [
                    {
                        "name":  "a11y-basics",
@@ -14,6 +14,62 @@
                        "version":  "1.0.0",
                        "triggers":  [
                                         "inclusive UI"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "accounting-playbook",
+                       "description":  "Run small-business accounting as a routine with weekly, monthly, and quarterly cadences. Use for year-round clean books.",
+                       "category":  "accounting",
+                       "kind":  "skill",
+                       "path":  "skills/accounting-playbook/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "keeping books clean, year-end prep"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "accounting-translate",
+                       "description":  "Turn profit-loss statements, balance sheets, and ledgers into plain language. Use when financial reports are confusing. General info only.",
+                       "category":  "accounting",
+                       "kind":  "skill",
+                       "path":  "skills/accounting-translate/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "confusing financial reports, reviewing statements"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "account-lockdown",
+                       "description":  "Lock down email, bank, and social accounts after suspicious activity. Use when you suspect a hack.",
+                       "category":  "security-privacy",
+                       "kind":  "skill",
+                       "path":  "skills/account-lockdown/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "suspected hack, strange login alerts"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "account-security-review",
+                       "description":  "Audit accounts, devices, and sharing for security gaps with severity verdicts. Use for yearly cleanups. BLOCK on unknown sessions or missing 2FA on email and bank.",
+                       "category":  "security-privacy",
+                       "kind":  "skill",
+                       "path":  "skills/account-security-review/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "yearly security cleanup, after losing a device"
                                     ],
                        "steps":  [
 
@@ -300,6 +356,62 @@
                                  ]
                    },
                    {
+                       "name":  "app-review-prep",
+                       "description":  "Audit apps against store rules before submission. Use before every release. BLOCK on crashes, broken purchases, or privacy-label gaps.",
+                       "category":  "mobile-dev",
+                       "kind":  "skill",
+                       "path":  "skills/app-review-prep/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "before submission, after a rejection"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "app-ship",
+                       "description":  "Ship a mobile app from spec to store listing to approved release. Use for launches.",
+                       "category":  "mobile-dev",
+                       "kind":  "workflow",
+                       "path":  "workflows/app-ship/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "launching an app, new release"
+                                    ],
+                       "steps":  [
+                                     "app-spec-parse, push-plan, store-listing, app-review-prep"
+                                 ]
+                   },
+                   {
+                       "name":  "app-ship-playbook",
+                       "description":  "Ship mobile apps with beta loops, release trains, and crash triage. Use for steady releases.",
+                       "category":  "mobile-dev",
+                       "kind":  "skill",
+                       "path":  "skills/app-ship-playbook/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "steady app releases, cutting review times"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "app-spec-parse",
+                       "description":  "Extract buildable facts from app ideas and specs. Use before estimating or building.",
+                       "category":  "mobile-dev",
+                       "kind":  "skill",
+                       "path":  "skills/app-spec-parse/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "new app idea, before estimating"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "aquarium-start",
                        "description":  "Cycle aquariums with stocking and water tests. Use for first tanks.",
                        "category":  "pets",
@@ -378,6 +490,20 @@
                        "version":  "1.0.0",
                        "triggers":  [
                                         "museum visits"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "audit-prep",
+                       "description":  "Assemble evidence and run a dry audit before the real one. Use 4 to 6 weeks before certification.",
+                       "category":  "compliance",
+                       "kind":  "skill",
+                       "path":  "skills/audit-prep/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "certification coming up, auditor visit scheduled"
                                     ],
                        "steps":  [
 
@@ -510,6 +636,20 @@
                                  ]
                    },
                    {
+                       "name":  "backup-verify",
+                       "description":  "Test that backups actually restore before you need them. Use quarterly or before big changes.",
+                       "category":  "security-privacy",
+                       "kind":  "skill",
+                       "path":  "skills/backup-verify/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "quarterly backup check, before OS reinstall"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "baking-basics",
                        "description":  "Bake reliable breads and cakes with weights, temps, and fixes. Use when starting baking.",
                        "category":  "cooking",
@@ -602,6 +742,34 @@
                        "version":  "1.0.0",
                        "triggers":  [
                                         "commuter bike issues"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "bill-fight",
+                       "description":  "Fight a medical bill from parsing to appeal to settled amount. Use for big or wrong bills.",
+                       "category":  "health-ops",
+                       "kind":  "workflow",
+                       "path":  "workflows/bill-fight/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "big medical bill, wrong charges"
+                                    ],
+                       "steps":  [
+                                     "bill-parse, insurance-translate, claim-appeal, care-cost-review"
+                                 ]
+                   },
+                   {
+                       "name":  "bill-parse",
+                       "description":  "Extract line items and flag errors in medical bills and EOBs. Use before paying anything big.",
+                       "category":  "health-ops",
+                       "kind":  "skill",
+                       "path":  "skills/bill-parse/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "big medical bill, EOB arrived"
                                     ],
                        "steps":  [
 
@@ -706,6 +874,34 @@
                                  ]
                    },
                    {
+                       "name":  "bookkeeping-setup",
+                       "description":  "Set up bookkeeping with a chart of accounts and monthly routine. Use when starting business books.",
+                       "category":  "accounting",
+                       "kind":  "skill",
+                       "path":  "skills/bookkeeping-setup/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "starting business books, messy finances"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "books-review",
+                       "description":  "Audit month-end close for reconciliations, missing receipts, and miscodes. Use before filing taxes or reporting. BLOCK on unreconciled bank balances.",
+                       "category":  "accounting",
+                       "kind":  "skill",
+                       "path":  "skills/books-review/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "month-end close, before tax filing"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "boundaries-guide",
                        "description":  "Set boundaries kindly with scripts for no and limits. Use when overcommitted.",
                        "category":  "relationships",
@@ -731,6 +927,34 @@
                                     ],
                        "steps":  [
 
+                                 ]
+                   },
+                   {
+                       "name":  "breach-parse",
+                       "description":  "Extract what was exposed, who is affected, and deadlines from breach notices. Use when you get a breach letter or alert.",
+                       "category":  "security-privacy",
+                       "kind":  "skill",
+                       "path":  "skills/breach-parse/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "breach letter arrived, alert about exposed data"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "breach-response",
+                       "description":  "Respond to a suspected hack from alert to locked-down accounts. Use when logins look wrong.",
+                       "category":  "security-privacy",
+                       "kind":  "workflow",
+                       "path":  "workflows/breach-response/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "suspected hack, strange login alerts"
+                                    ],
+                       "steps":  [
+                                     "phishing-spot, account-lockdown, password-manager, backup-verify"
                                  ]
                    },
                    {
@@ -930,6 +1154,20 @@
                                  ]
                    },
                    {
+                       "name":  "campaign-parse",
+                       "description":  "Extract spend, results, and winners from campaign reports. Use after a campaign ends.",
+                       "category":  "sales-marketing",
+                       "kind":  "skill",
+                       "path":  "skills/campaign-parse/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "campaign ended, reviewing ad spend"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "camp-cook",
                        "description":  "Cook camp meals with one-pot plans and bear-safe storage. Use for overnights.",
                        "category":  "outdoors",
@@ -1014,6 +1252,20 @@
                                  ]
                    },
                    {
+                       "name":  "capsule-build",
+                       "description":  "Build a capsule wardrobe with outfit math and a shopping list. Use for simpler mornings.",
+                       "category":  "fashion-style",
+                       "kind":  "skill",
+                       "path":  "skills/capsule-build/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "simpler mornings, wardrobe restart"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "carbon-cut",
                        "description":  "Cut footprints with high-impact moves first. Use for climate action.",
                        "category":  "eco",
@@ -1070,6 +1322,34 @@
                                  ]
                    },
                    {
+                       "name":  "care-circle",
+                       "description":  "Set up elder care from needs map to schedule to proofed home. Use when care begins.",
+                       "category":  "senior-care",
+                       "kind":  "workflow",
+                       "path":  "workflows/care-circle/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "care begins, parent needs help"
+                                    ],
+                       "steps":  [
+                                     "needs-parse, caregiver-plan, fall-proofing, care-quality-review"
+                                 ]
+                   },
+                   {
+                       "name":  "care-cost-review",
+                       "description":  "Audit medical bills for errors and fair pricing before paying. Use for bills over your comfort threshold. BLOCK on duplicate or unreceived-service charges.",
+                       "category":  "health-ops",
+                       "kind":  "skill",
+                       "path":  "skills/care-cost-review/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "big bill arrived, before paying"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "career-playbook",
                        "description":  "Career-growth best practices for steady advancement. Use for yearly planning.",
                        "category":  "career",
@@ -1095,6 +1375,62 @@
                                     ],
                        "steps":  [
                                      "career-playbook, curriculum-plan, resume-writer, networking-guide"
+                                 ]
+                   },
+                   {
+                       "name":  "caregiver-plan",
+                       "description":  "Build a caregiving schedule with helpers and backup coverage. Use when family shares care. Information only.",
+                       "category":  "senior-care",
+                       "kind":  "skill",
+                       "path":  "skills/caregiver-plan/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "family shares care, hiring help"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "caregiving-playbook",
+                       "description":  "Run family caregiving with rhythms, paperwork, and respite. Use for the long haul. Information only.",
+                       "category":  "senior-care",
+                       "kind":  "skill",
+                       "path":  "skills/caregiving-playbook/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "long-term caregiving, caregiver burnout"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "care-options-translate",
+                       "description":  "Turn care options and benefit letters into plain language. Use when planning for aging parents. General info only.",
+                       "category":  "senior-care",
+                       "kind":  "skill",
+                       "path":  "skills/care-options-translate/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "planning for aging parents, care choices overwhelm"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "care-quality-review",
+                       "description":  "Audit care quality with observations and incident notes. Use monthly. ESCALATE on neglect, abuse, or medical red flags. Information only.",
+                       "category":  "senior-care",
+                       "kind":  "skill",
+                       "path":  "skills/care-quality-review/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "monthly care check, worried about care"
+                                    ],
+                       "steps":  [
+
                                  ]
                    },
                    {
@@ -1238,6 +1574,20 @@
                                  ]
                    },
                    {
+                       "name":  "churn-save",
+                       "description":  "Run churn saves with reason-matched offers and scripts. Use when cancellation requests spike.",
+                       "category":  "customer-success",
+                       "kind":  "skill",
+                       "path":  "skills/churn-save/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "cancellation requests, renewal season"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "ci-pipeline",
                        "description":  "Build fast reliable CI with lint, test, and deploy gates. Use when creating or fixing continuous integration workflows.",
                        "category":  "devops-infra",
@@ -1260,6 +1610,20 @@
                        "version":  "1.0.0",
                        "triggers":  [
                                         "fact-checking a draft"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "claim-appeal",
+                       "description":  "Appeal denied claims with evidence and letter drafts. Use within appeal deadlines. General info only.",
+                       "category":  "health-ops",
+                       "kind":  "skill",
+                       "path":  "skills/claim-appeal/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "claim denied, prior auth denied"
                                     ],
                        "steps":  [
 
@@ -1316,6 +1680,20 @@
                        "version":  "1.0.0",
                        "triggers":  [
                                         "before climbing"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "closet-parse",
+                       "description":  "Sort a closet inventory into keep, tailor, donate, and replace. Use for seasonal refreshes.",
+                       "category":  "fashion-style",
+                       "kind":  "skill",
+                       "path":  "skills/closet-parse/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "seasonal refresh, closet chaos"
                                     ],
                        "steps":  [
 
@@ -1448,6 +1826,20 @@
                                  ]
                    },
                    {
+                       "name":  "color-match",
+                       "description":  "Match colors to skin tone with palettes and combos. Use when colors wash you out.",
+                       "category":  "fashion-style",
+                       "kind":  "skill",
+                       "path":  "skills/color-match/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "colors wash me out, building cohesion"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "communication-basics",
                        "description":  "Say hard things clearly with I-statements and repair. Use when talks go sideways.",
                        "category":  "relationships",
@@ -1456,6 +1848,34 @@
                        "version":  "1.0.0",
                        "triggers":  [
                                         "talks going sideways"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "compliance-playbook",
+                       "description":  "Run compliance as a routine with control checks and renewal dates. Use when staying certified year-round.",
+                       "category":  "compliance",
+                       "kind":  "skill",
+                       "path":  "skills/compliance-playbook/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "staying certified, renewal season"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "compliance-review",
+                       "description":  "Audit controls and evidence against a framework with severity verdicts. Use before signing attestations. BLOCK on missing evidence for critical controls.",
+                       "category":  "compliance",
+                       "kind":  "skill",
+                       "path":  "skills/compliance-review/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "pre-certification check, vendor security questionnaire"
                                     ],
                        "steps":  [
 
@@ -1932,6 +2352,20 @@
                        "version":  "1.0.0",
                        "triggers":  [
                                         "SQL transform pipelines"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "deal-review",
+                       "description":  "Audit inspection reports and deal terms with repair math. Use during contingency. BLOCK on structural, mold, or title issues.",
+                       "category":  "real-estate",
+                       "kind":  "skill",
+                       "path":  "skills/deal-review/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "inspection back, contingency deadline"
                                     ],
                        "steps":  [
 
@@ -2624,6 +3058,20 @@
                                  ]
                    },
                    {
+                       "name":  "fall-proofing",
+                       "description":  "Fall-proof a home room by room with gear and costs. Use before or after a fall.",
+                       "category":  "senior-care",
+                       "kind":  "skill",
+                       "path":  "skills/fall-proofing/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "after a fall, aging in place"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "family-budget",
                        "description":  "Run a family budget with kid costs and savings goals. Use when money is tight.",
                        "category":  "parenting",
@@ -2688,6 +3136,20 @@
                        "version":  "1.0.0",
                        "triggers":  [
                                         "performance talks"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "feedback-parse",
+                       "description":  "Extract themes, quotes, and severity from user feedback and interviews. Use after research sessions.",
+                       "category":  "product-ux",
+                       "kind":  "skill",
+                       "path":  "skills/feedback-parse/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "after user interviews, survey results in"
                                     ],
                        "steps":  [
 
@@ -2845,6 +3307,20 @@
                                     ],
                        "steps":  [
                                      "fitness-plan, nutrition-plan, habit-builder, sleep-improve"
+                                 ]
+                   },
+                   {
+                       "name":  "fit-translate",
+                       "description":  "Turn size charts, fit terms, and fabric labels into plain language. Use when shopping or tailoring.",
+                       "category":  "fashion-style",
+                       "kind":  "skill",
+                       "path":  "skills/fit-translate/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "confusing size charts, tailoring visit"
+                                    ],
+                       "steps":  [
+
                                  ]
                    },
                    {
@@ -3086,6 +3562,20 @@
                                  ]
                    },
                    {
+                       "name":  "funnel-build",
+                       "description":  "Build a marketing funnel with conversion math and content per stage. Use when leads are random.",
+                       "category":  "sales-marketing",
+                       "kind":  "skill",
+                       "path":  "skills/funnel-build/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "leads are random, launching acquisition"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "furniture-assemble",
                        "description":  "Guide flat-pack furniture assembly without leftover screws. Use for IKEA-style builds.",
                        "category":  "diy-maker",
@@ -3164,6 +3654,20 @@
                        "version":  "1.0.0",
                        "triggers":  [
                                         "GCP work"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "gdpr-checklist",
+                       "description":  "Handle GDPR data requests, consent records, and deletion workflows. Use when customers exercise privacy rights. General info only.",
+                       "category":  "compliance",
+                       "kind":  "skill",
+                       "path":  "skills/gdpr-checklist/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "data deletion request, privacy rights request"
                                     ],
                        "steps":  [
 
@@ -3436,6 +3940,20 @@
                                  ]
                    },
                    {
+                       "name":  "growth-playbook",
+                       "description":  "Run growth as weekly experiments with kill rules and a channel scorecard. Use for steady pipeline.",
+                       "category":  "sales-marketing",
+                       "kind":  "skill",
+                       "path":  "skills/growth-playbook/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "steady pipeline needed, scaling acquisition"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "guitar-start",
                        "description":  "Play guitar with chords and practice loops. Use for beginners.",
                        "category":  "music",
@@ -3506,6 +4024,20 @@
                                  ]
                    },
                    {
+                       "name":  "help-center-write",
+                       "description":  "Write help-center articles that deflect tickets. Use for the top repeated questions.",
+                       "category":  "customer-success",
+                       "kind":  "skill",
+                       "path":  "skills/help-center-write/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "repeated questions, new feature launch"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "hiking-prep",
                        "description":  "Plan day hikes with gear, food, and turnaround times. Use before any trail.",
                        "category":  "outdoors",
@@ -3528,6 +4060,20 @@
                        "version":  "1.0.0",
                        "triggers":  [
                                         "hiring for a role"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "hiring-review",
+                       "description":  "Audit hiring process for bias risks and consistency with evidence. Use quarterly. BLOCK on criteria that filter protected traits.",
+                       "category":  "people-hr",
+                       "kind":  "skill",
+                       "path":  "skills/hiring-review/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "quarterly hiring audit, offer disputes"
                                     ],
                        "steps":  [
 
@@ -3898,6 +4444,20 @@
                                  ]
                    },
                    {
+                       "name":  "insurance-translate",
+                       "description":  "Turn insurance benefits and EOBs into plain language. Use when bills confuse. General info only.",
+                       "category":  "health-ops",
+                       "kind":  "skill",
+                       "path":  "skills/insurance-translate/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "confusing medical bill, new insurance plan"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "interior-design",
                        "description":  "Design rooms with layout, light, and budget mood boards. Use for refreshes.",
                        "category":  "housing",
@@ -3920,6 +4480,20 @@
                        "version":  "1.0.0",
                        "triggers":  [
                                         "preparing for interviews"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "inventory-plan",
+                       "description":  "Plan inventory with reorder points and safety stock. Use when stockouts or overstocks hurt.",
+                       "category":  "supply-chain",
+                       "kind":  "skill",
+                       "path":  "skills/inventory-plan/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "stockouts, cash stuck in stock"
                                     ],
                        "steps":  [
 
@@ -4046,6 +4620,20 @@
                        "version":  "1.0.0",
                        "triggers":  [
                                         "first pieces"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "job-desc-write",
+                       "description":  "Write job descriptions with outcomes, must-haves, and pay ranges. Use for every open role.",
+                       "category":  "people-hr",
+                       "kind":  "skill",
+                       "path":  "skills/job-desc-write/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "opening a role, rewriting a job post"
                                     ],
                        "steps":  [
 
@@ -4276,6 +4864,20 @@
                                  ]
                    },
                    {
+                       "name":  "landlord-playbook",
+                       "description":  "Run rentals with screening, maintenance, and reserve routines. Use for first or fifth rental. General info only.",
+                       "category":  "real-estate",
+                       "kind":  "skill",
+                       "path":  "skills/landlord-playbook/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "first rental, self-managing"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "language-tutor",
                        "description":  "Practice a language with corrections and drills. Use for daily speaking and writing practice.",
                        "category":  "education",
@@ -4354,6 +4956,20 @@
                        "version":  "1.0.0",
                        "triggers":  [
                                         "after a layoff"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "lead-magnet",
+                       "description":  "Design lead magnets with landing copy and follow-up emails. Use to grow an email list.",
+                       "category":  "sales-marketing",
+                       "kind":  "skill",
+                       "path":  "skills/lead-magnet/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "growing email list, needing leads"
                                     ],
                        "steps":  [
 
@@ -4472,6 +5088,20 @@
                                  ]
                    },
                    {
+                       "name":  "listing-parse",
+                       "description":  "Extract comparable facts from listings and disclosures. Use before touring or offering.",
+                       "category":  "real-estate",
+                       "kind":  "skill",
+                       "path":  "skills/listing-parse/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "comparing listings, before touring"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "llc-start",
                        "description":  "Form an LLC with state steps and operating basics. Use for new businesses. Lawyer for specifics.",
                        "category":  "law-life",
@@ -4522,6 +5152,20 @@
                        "version":  "1.0.0",
                        "triggers":  [
                                         "local roots"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "logistics-translate",
+                       "description":  "Turn logistics quotes and Incoterms into plain language. Use when freight quotes confuse.",
+                       "category":  "supply-chain",
+                       "kind":  "skill",
+                       "path":  "skills/logistics-translate/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "confusing freight quote, first import"
                                     ],
                        "steps":  [
 
@@ -4648,6 +5292,20 @@
                        "version":  "1.0.0",
                        "triggers":  [
                                         "launching or promoting a product"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "marketing-translate",
+                       "description":  "Turn marketing metrics and funnel reports into plain language. Use when dashboards confuse more than clarify.",
+                       "category":  "sales-marketing",
+                       "kind":  "skill",
+                       "path":  "skills/marketing-translate/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "confusing dashboards, monthly marketing review"
                                     ],
                        "steps":  [
 
@@ -4990,6 +5648,20 @@
                                  ]
                    },
                    {
+                       "name":  "mobile-translate",
+                       "description":  "Turn native versus cross-platform debates into plain trade-offs. Use when choosing a mobile stack.",
+                       "category":  "mobile-dev",
+                       "kind":  "skill",
+                       "path":  "skills/mobile-translate/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "choosing mobile stack, native or cross-platform"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "money-playbook",
                        "description":  "Personal-finance best practices for long-term habits. Use when building money systems. General information, not professional advice.",
                        "category":  "legal-finance",
@@ -5029,6 +5701,20 @@
                                     ],
                        "steps":  [
 
+                                 ]
+                   },
+                   {
+                       "name":  "month-end-close",
+                       "description":  "Close the month from receipts to reconciled books and payroll. Use at every month-end.",
+                       "category":  "accounting",
+                       "kind":  "workflow",
+                       "path":  "workflows/month-end-close/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "month-end close, payroll week"
+                                    ],
+                       "steps":  [
+                                     "receipt-parse, bookkeeping-setup, books-review, payroll-run"
                                  ]
                    },
                    {
@@ -5166,6 +5852,20 @@
                        "version":  "1.0.0",
                        "triggers":  [
                                         "sharing secrets"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "needs-parse",
+                       "description":  "Turn assessments and doctor notes into a needs map. Use when care needs change. Information only, professionals decide care.",
+                       "category":  "senior-care",
+                       "kind":  "skill",
+                       "path":  "skills/needs-parse/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "care needs changed, after a fall or diagnosis"
                                     ],
                        "steps":  [
 
@@ -5424,6 +6124,20 @@
                                  ]
                    },
                    {
+                       "name":  "offer-worksheet",
+                       "description":  "Build offer worksheets with contingencies and timelines. Use when ready to bid. Confirm with your agent.",
+                       "category":  "real-estate",
+                       "kind":  "skill",
+                       "path":  "skills/offer-worksheet/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "ready to bid, multiple-offer situation"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "okr-goals",
                        "description":  "Set OKRs with outcomes and weekly check-ins. Use for team focus.",
                        "category":  "productivity",
@@ -5676,6 +6390,34 @@
                                  ]
                    },
                    {
+                       "name":  "patient-playbook",
+                       "description":  "Run healthcare admin with records, checkups, and bill routines. Use to stop paperwork chaos. Information only.",
+                       "category":  "health-ops",
+                       "kind":  "skill",
+                       "path":  "skills/patient-playbook/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "paperwork chaos, managing family care"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "payroll-run",
+                       "description":  "Run payroll with deductions, filings, and pay stubs. Use every pay period. Confirm filings with your provider.",
+                       "category":  "accounting",
+                       "kind":  "skill",
+                       "path":  "skills/payroll-run/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "paying employees, new hire payroll"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "pc-build",
                        "description":  "Build a PC with compatible parts and assembly order. Use for custom desktops. Never open a PSU.",
                        "category":  "hardware",
@@ -5698,6 +6440,20 @@
                        "version":  "1.0.0",
                        "triggers":  [
                                         "PC problems"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "people-playbook",
+                       "description":  "Run HR operations from hiring to exit with checklists and calendars. Use when HR lives in someone\u0027s head.",
+                       "category":  "people-hr",
+                       "kind":  "skill",
+                       "path":  "skills/people-playbook/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "first HR hire, scaling the team"
                                     ],
                        "steps":  [
 
@@ -6110,6 +6866,34 @@
                                  ]
                    },
                    {
+                       "name":  "policy-parse",
+                       "description":  "Extract testable requirements and evidence needs from regulations or policies. Use before an audit or certification push.",
+                       "category":  "compliance",
+                       "kind":  "skill",
+                       "path":  "skills/policy-parse/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "preparing for an audit, reading a new policy"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "policy-translate",
+                       "description":  "Turn HR handbooks and policies into plain language for employees. Use when policies confuse. General info only.",
+                       "category":  "people-hr",
+                       "kind":  "skill",
+                       "path":  "skills/policy-translate/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "confusing HR policy, new handbook"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "pool-care",
                        "description":  "Balance pool chemistry with testing and cleaning rhythm. Use for pool owners.",
                        "category":  "home-life",
@@ -6278,6 +7062,20 @@
                                  ]
                    },
                    {
+                       "name":  "pricing-review",
+                       "description":  "Audit pricing against competitors and willingness to pay. Use before changing prices. Evidence required for every claim.",
+                       "category":  "sales-marketing",
+                       "kind":  "skill",
+                       "path":  "skills/pricing-review/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "changing prices, new product pricing"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "pricing-strategy",
                        "description":  "Price products with tiers, anchors, and tests. Use before launches.",
                        "category":  "business-ops",
@@ -6320,6 +7118,20 @@
                                  ]
                    },
                    {
+                       "name":  "privacy-playbook",
+                       "description":  "Run weekly privacy hygiene across apps, browsers, and data brokers. Use when setting up or tightening privacy.",
+                       "category":  "security-privacy",
+                       "kind":  "skill",
+                       "path":  "skills/privacy-playbook/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "tightening privacy, new phone setup"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "privacy-rights",
                        "description":  "Exercise data rights with deletion and opt-out scripts. Use for privacy cleanup. General info.",
                        "category":  "law-life",
@@ -6342,6 +7154,34 @@
                        "version":  "1.0.0",
                        "triggers":  [
                                         "avoiding tasks"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "product-launch",
+                       "description":  "Launch a feature from stories to tested UI to announcement. Use for product releases.",
+                       "category":  "product-ux",
+                       "kind":  "workflow",
+                       "path":  "workflows/product-launch/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "releasing a feature, product launch"
+                                    ],
+                       "steps":  [
+                                     "user-story-write, wireframe-plan, usability-review, marketing-copy, content-review"
+                                 ]
+                   },
+                   {
+                       "name":  "product-playbook",
+                       "description":  "Run product discovery-to-launch as a routine with metrics that matter. Use when owning a product area.",
+                       "category":  "product-ux",
+                       "kind":  "skill",
+                       "path":  "skills/product-playbook/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "owning a product, launch planning"
                                     ],
                        "steps":  [
 
@@ -6446,6 +7286,20 @@
                                  ]
                    },
                    {
+                       "name":  "push-plan",
+                       "description":  "Plan push notifications with triggers, copy, and opt-in flows. Use to lift retention without spam.",
+                       "category":  "mobile-dev",
+                       "kind":  "skill",
+                       "path":  "skills/push-plan/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "lifting retention, adding notifications"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "puzzles-train",
                        "description":  "Train logic with puzzle ladders. Use for fun and interviews.",
                        "category":  "play",
@@ -6524,6 +7378,20 @@
                        "version":  "1.0.0",
                        "triggers":  [
                                         "stakeholders asking for numbers"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "quote-parse",
+                       "description":  "Extract comparable facts from supplier quotes into one table. Use before choosing vendors.",
+                       "category":  "supply-chain",
+                       "kind":  "skill",
+                       "path":  "skills/quote-parse/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "choosing a supplier, quotes in hand"
                                     ],
                        "steps":  [
 
@@ -6628,6 +7496,34 @@
                                  ]
                    },
                    {
+                       "name":  "realty-translate",
+                       "description":  "Turn listings, disclosures, and agent jargon into plain language. Use when house hunting. General info only.",
+                       "category":  "real-estate",
+                       "kind":  "skill",
+                       "path":  "skills/realty-translate/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "house hunting, confusing disclosures"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "receipt-parse",
+                       "description":  "Extract transactions from receipts and invoices into clean bookable rows. Use when catching up on books.",
+                       "category":  "accounting",
+                       "kind":  "skill",
+                       "path":  "skills/receipt-parse/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "catching up on books, shoebox of receipts"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "recording-basics",
                        "description":  "Record at home with mic placement and mixing basics. Use for demos.",
                        "category":  "music",
@@ -6698,6 +7594,20 @@
                                  ]
                    },
                    {
+                       "name":  "referral-track",
+                       "description":  "Track referrals and prior authorizations to completion. Use when care stalls in paperwork.",
+                       "category":  "health-ops",
+                       "kind":  "skill",
+                       "path":  "skills/referral-track/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "waiting on referral, prior auth stuck"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "regex-guide",
                        "description":  "Write regexes that work with testing habits. Use for text wrangling.",
                        "category":  "everyday-tech",
@@ -6706,6 +7616,20 @@
                        "version":  "1.0.0",
                        "triggers":  [
                                         "text wrangling"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "regulation-translate",
+                       "description":  "Turn GDPR, SOC 2, or HIPAA requirements into plain language. Use when a regulation first lands on your desk. General info only, confirm with counsel.",
+                       "category":  "compliance",
+                       "kind":  "skill",
+                       "path":  "skills/regulation-translate/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "new regulation to follow, customer asks about compliance"
                                     ],
                        "steps":  [
 
@@ -6751,6 +7675,34 @@
                                     ],
                        "steps":  [
 
+                                 ]
+                   },
+                   {
+                       "name":  "rental-analyze",
+                       "description":  "Analyze rental deals with cap rate, cash flow, and reserves. Use before offering on rentals. General info only.",
+                       "category":  "real-estate",
+                       "kind":  "skill",
+                       "path":  "skills/rental-analyze/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "rental offer coming, comparing properties"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "rental-buy",
+                       "description":  "Buy property from listing facts to deal math to vetted offer. Use for purchases.",
+                       "category":  "real-estate",
+                       "kind":  "workflow",
+                       "path":  "workflows/rental-buy/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "buying property, rental purchase"
+                                    ],
+                       "steps":  [
+                                     "listing-parse, rental-analyze, offer-worksheet, deal-review"
                                  ]
                    },
                    {
@@ -6866,6 +7818,20 @@
                                  ]
                    },
                    {
+                       "name":  "restock-order",
+                       "description":  "Restock from quotes to scored supplier to inventory plan. Use when reordering.",
+                       "category":  "supply-chain",
+                       "kind":  "workflow",
+                       "path":  "workflows/restock-order/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "reordering stock, new supplier needed"
+                                    ],
+                       "steps":  [
+                                     "quote-parse, vendor-scorecard, supplier-review, inventory-plan"
+                                 ]
+                   },
+                   {
                        "name":  "result-review",
                        "description":  "Peer-review results and analyses for errors before sharing. Use before publishing or presenting.",
                        "category":  "science-lab",
@@ -6874,6 +7840,20 @@
                        "version":  "1.0.0",
                        "triggers":  [
                                         "before publishing or presenting results"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "resume-parse",
+                       "description":  "Extract must-have hits and flags from resumes for screening. Use when hiring. Screen on skills, never on protected traits.",
+                       "category":  "people-hr",
+                       "kind":  "skill",
+                       "path":  "skills/resume-parse/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "screening applicants, too many resumes"
                                     ],
                        "steps":  [
 
@@ -7062,6 +8042,20 @@
                                  ]
                    },
                    {
+                       "name":  "salary-band",
+                       "description":  "Build salary bands with levels, ranges, and progression rules. Use for fair pay. General info only.",
+                       "category":  "people-hr",
+                       "kind":  "skill",
+                       "path":  "skills/salary-band/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "setting pay ranges, offer decisions"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "salary-compare",
                        "description":  "Compare job offers on total compensation. Use when evaluating competing offers.",
                        "category":  "legal-finance",
@@ -7101,6 +8095,20 @@
                                     ],
                        "steps":  [
 
+                                 ]
+                   },
+                   {
+                       "name":  "sales-pipeline",
+                       "description":  "Build pipeline from funnel to lead magnet to customer interviews. Use when starting acquisition.",
+                       "category":  "sales-marketing",
+                       "kind":  "workflow",
+                       "path":  "workflows/sales-pipeline/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "starting acquisition, empty pipeline"
+                                    ],
+                       "steps":  [
+                                     "funnel-build, lead-magnet, customer-interviews, pricing-review"
                                  ]
                    },
                    {
@@ -7280,6 +8288,20 @@
                        "version":  "0.1.0",
                        "triggers":  [
 
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "security-translate",
+                       "description":  "Turn breach notices, security alerts, and privacy prompts into plain language. Use when a warning is confusing. General info only.",
+                       "category":  "security-privacy",
+                       "kind":  "skill",
+                       "path":  "skills/security-translate/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "confusing breach notice, privacy prompt help"
                                     ],
                        "steps":  [
 
@@ -7608,6 +8630,20 @@
                                  ]
                    },
                    {
+                       "name":  "soc2-prep",
+                       "description":  "Prepare for SOC 2 or similar certification from requirements to audit pack. Use 6 weeks before the audit.",
+                       "category":  "compliance",
+                       "kind":  "workflow",
+                       "path":  "workflows/soc2-prep/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "certification coming up, enterprise deal requires SOC 2"
+                                    ],
+                       "steps":  [
+                                     "policy-parse, audit-prep, compliance-review, security-audit"
+                                 ]
+                   },
+                   {
                        "name":  "solar-evaluate",
                        "description":  "Evaluate home solar with usage math and quotes. Use before buying.",
                        "category":  "eco",
@@ -7644,6 +8680,20 @@
                        "version":  "1.0.0",
                        "triggers":  [
                                         "documenting a repeated process"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "sourcing-playbook",
+                       "description":  "Run sourcing with backup suppliers and disruption drills. Use when one supplier is a single point of failure.",
+                       "category":  "supply-chain",
+                       "kind":  "skill",
+                       "path":  "skills/sourcing-playbook/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "single-supplier risk, building resilience"
                                     ],
                        "steps":  [
 
@@ -7846,6 +8896,20 @@
                                  ]
                    },
                    {
+                       "name":  "store-listing",
+                       "description":  "Write app-store listings with screenshots and keyword plans. Use before submitting.",
+                       "category":  "mobile-dev",
+                       "kind":  "skill",
+                       "path":  "skills/store-listing/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "submitting an app, downloads stalled"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "storm-prep",
                        "description":  "Ride out storms with supplies and safe rooms. Use for hurricane season.",
                        "category":  "safety",
@@ -7930,6 +8994,20 @@
                                  ]
                    },
                    {
+                       "name":  "style-playbook",
+                       "description":  "Run personal style with fit rules, care routines, and seasonal buys. Use for lasting style on a budget.",
+                       "category":  "fashion-style",
+                       "kind":  "skill",
+                       "path":  "skills/style-playbook/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "lasting style, budget refresh"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "style-wardrobe",
                        "description":  "Build personal style with capsules and fit rules. Use for wardrobe refreshes.",
                        "category":  "creative-media",
@@ -7944,6 +9022,48 @@
                                  ]
                    },
                    {
+                       "name":  "success-playbook",
+                       "description":  "Run customer success with health scores, onboarding, and QBRs. Use to cut churn systematically.",
+                       "category":  "customer-success",
+                       "kind":  "skill",
+                       "path":  "skills/success-playbook/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "cutting churn, scaling CS"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "supplier-review",
+                       "description":  "Audit supplier performance on delivery, quality, and cost with evidence. Use before renewals. BLOCK on safety or compliance failures.",
+                       "category":  "supply-chain",
+                       "kind":  "skill",
+                       "path":  "skills/supplier-review/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "before renewals, quality complaints"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "support-quality-review",
+                       "description":  "Audit support quality by scoring tickets on empathy, accuracy, and resolution. Use monthly. BLOCK on unresolved legal or safety issues.",
+                       "category":  "customer-success",
+                       "kind":  "skill",
+                       "path":  "skills/support-quality-review/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "monthly QA, CSAT dropped"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "support-reply",
                        "description":  "Draft empathetic customer support responses. Use for tickets and bad reviews.",
                        "category":  "business-ops",
@@ -7952,6 +9072,20 @@
                        "version":  "1.0.0",
                        "triggers":  [
                                         "answering support tickets"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "support-translate",
+                       "description":  "Turn support policies and SLAs into plain language for customers. Use when policies cause confusion.",
+                       "category":  "customer-success",
+                       "kind":  "skill",
+                       "path":  "skills/support-translate/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "policy confusion, angry about process"
                                     ],
                        "steps":  [
 
@@ -8266,6 +9400,20 @@
                                  ]
                    },
                    {
+                       "name":  "ticket-parse",
+                       "description":  "Extract real problems and frequency from support tickets. Use for weekly triage.",
+                       "category":  "customer-success",
+                       "kind":  "skill",
+                       "path":  "skills/ticket-parse/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "weekly ticket triage, spike in complaints"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "tiling-guide",
                        "description":  "Tile floors and walls with layout, cuts, and grout. Use for bathroom and kitchen jobs.",
                        "category":  "diy-maker",
@@ -8504,6 +9652,20 @@
                                  ]
                    },
                    {
+                       "name":  "usability-review",
+                       "description":  "Audit usability sessions with task success rates and severity findings. Use before shipping UI. BLOCK on critical task failures.",
+                       "category":  "product-ux",
+                       "kind":  "skill",
+                       "path":  "skills/usability-review/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "before shipping UI, after usability tests"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "used-car-review",
                        "description":  "Inspect used cars with a 100-point check before paying. Use before any used purchase.",
                        "category":  "vehicles",
@@ -8518,6 +9680,34 @@
                                  ]
                    },
                    {
+                       "name":  "user-story-write",
+                       "description":  "Write user stories with testable acceptance criteria. Use when planning a feature.",
+                       "category":  "product-ux",
+                       "kind":  "skill",
+                       "path":  "skills/user-story-write/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "planning a feature, sprint planning"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "ux-jargon-translate",
+                       "description":  "Turn UX research and product jargon into plain language for stakeholders. Use when research needs to drive decisions.",
+                       "category":  "product-ux",
+                       "kind":  "skill",
+                       "path":  "skills/ux-jargon-translate/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "sharing research findings, stakeholder confusion"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
                        "name":  "vector-db",
                        "description":  "Store embeddings with vector indexes and recall tests. Use for RAG storage.",
                        "category":  "data-platforms",
@@ -8526,6 +9716,20 @@
                        "version":  "1.0.0",
                        "triggers":  [
                                         "RAG storage"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "vendor-scorecard",
+                       "description":  "Score vendors on quality, delivery, cost, and risk. Use quarterly or before renewals.",
+                       "category":  "supply-chain",
+                       "kind":  "skill",
+                       "path":  "skills/vendor-scorecard/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "renewing contracts, vendor problems"
                                     ],
                        "steps":  [
 
@@ -8680,6 +9884,34 @@
                        "version":  "1.0.0",
                        "triggers":  [
                                         "Vue apps"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "wardrobe-refresh",
+                       "description":  "Refresh a wardrobe from closet sort to capsule to buy list. Use each season.",
+                       "category":  "fashion-style",
+                       "kind":  "workflow",
+                       "path":  "workflows/wardrobe-refresh/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "seasonal refresh, nothing to wear"
+                                    ],
+                       "steps":  [
+                                     "closet-parse, capsule-build, color-match, wardrobe-review"
+                                 ]
+                   },
+                   {
+                       "name":  "wardrobe-review",
+                       "description":  "Audit a wardrobe for gaps, wear, and cost-per-wear. Use before shopping seasons.",
+                       "category":  "fashion-style",
+                       "kind":  "skill",
+                       "path":  "skills/wardrobe-review/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "before shopping, nothing to wear"
                                     ],
                        "steps":  [
 
@@ -8882,6 +10114,20 @@
                                  ]
                    },
                    {
+                       "name":  "winback-run",
+                       "description":  "Win back churn from reasons to save scripts to help articles. Use when churn spikes.",
+                       "category":  "customer-success",
+                       "kind":  "workflow",
+                       "path":  "workflows/winback-run/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "churn spike, cancellation wave"
+                                    ],
+                       "steps":  [
+                                     "ticket-parse, churn-save, support-quality-review, help-center-write"
+                                 ]
+                   },
+                   {
                        "name":  "wine-basics",
                        "description":  "Choose and serve wine with pairings and storage. Use for dinners and gifts.",
                        "category":  "cooking",
@@ -8904,6 +10150,20 @@
                        "version":  "1.0.0",
                        "triggers":  [
                                         "before snow season"
+                                    ],
+                       "steps":  [
+
+                                 ]
+                   },
+                   {
+                       "name":  "wireframe-plan",
+                       "description":  "Plan wireframes with screens, flows, and usability test tasks. Use before visual design.",
+                       "category":  "product-ux",
+                       "kind":  "skill",
+                       "path":  "skills/wireframe-plan/SKILL.md",
+                       "version":  "1.0.0",
+                       "triggers":  [
+                                        "starting a design, before hi-fi mockups"
                                     ],
                        "steps":  [
 
